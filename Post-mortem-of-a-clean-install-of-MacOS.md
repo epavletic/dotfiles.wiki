@@ -12,10 +12,3 @@ Initially I looked forward to installing most of my apps via Homebrew casks in o
 
 ## Global npm Packages
 At the outset I planned to use a plain ol’ `package.json` sitting in my .dotfiles-folder and just `npm install -g` after setting up Node/npm, but the result was not pretty (at all :weary:). Since it turns out that it’s not possible to specify dependencies as "global" in a package.json (and I wanted to keep things simple and avoid `preinstall`-scripts) I took a different stab at the problem, and just set up a `globalPackages` list which I then iterated over and installed all the packages as part of the [Node setup](https://github.com/epavletic/dotfiles/blob/master/_bootstrap/setup-node.sh).
-
-## Local Apache/MySQL/PHP-setup
-There’s a ton of ways to have this set up (MAMP etc.) but this guide/setup by [Alan Ivey](https://twitter.com/alanthing) is awesome and makes great use of Homebrew Services to set up an enviroment that is easy to manage:
-
-* [OS X 10.10 Yosemite Local Development Environment: Apache, PHP, and MySQL with Homebrew](https://echo.co/blog/os-x-1010-yosemite-local-development-environment-apache-php-and-mysql-homebrew)
-
-If you don’t need a [Vagrant](https://www.vagrantup.com/) or [Docker](https://www.docker.com/)-based setup, I highly recommend this approach (The title says 10.10 Yosemite, but it all works just as well with El Capitan). 
